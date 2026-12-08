@@ -264,17 +264,17 @@
             display-name = "Sym";
             bindings = <
 //    ┌───────┬─────┬────────────────┬────────────────┬────────────────┬─────┬─────┬────────────────┬────────────────┬────────────────┬────────────────┬───────┐
-//    │ tog 1 │  ~  │       &        │       *        │       (        │  )  │  -  │       =        │       [        │       ]        │       \        │ tog 1 │
+//    │ tog 1 │  ~  │       &        │       *        │       (        │  )  │  -  │       =        │       (        │       )        │       \        │ tog 1 │
 //    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │ &lhmini lalt $ │ &lhmini lctl % │ &lhmini lsft ^ │     │  _  │ &rhmini lsft + │ &rhmini lctl { │ &rhmini lalt ] │ &rhmini lgui ' │       │
+//    │       │     │ &lhmini lalt $ │ &lhmini lctl % │ &lhmini lsft ^ │     │  _  │ &rhmini lsft + │ &rhmini lctl [ │ &rhmini lalt ] │ &rhmini lgui " │       │
 //    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │       !        │       @        │       #        │     │     │                │                │                │                │       │
+//    │       │     │       !        │       @        │       #        │     │     │                │       {        │       }        │       '        │       │
 //    └───────┴─────┴────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┴────────────────┴───────┘
 //                                   │                │                │     │     │                │                │
 //                                   └────────────────┴────────────────┴─────┴─────┴────────────────┴────────────────┘
-  &tog 1   &kp TILDE   &kp AMPS            &kp STAR              &kp LPAR              &kp RPAR   &kp MINUS   &kp EQUAL            &kp LBKT             &kp RBKT            &kp BSLH           &tog 1
-  &trans   &trans      &lhmini LALT DLLR   &lhmini LCTRL PRCNT   &lhmini LSHFT CARET   &trans     &kp UNDER   &rhmini LSHFT PLUS   &rhmini LCTRL LBRC   &rhmini LALT RBKT   &rhmini LWIN SQT   &trans
-  &trans   &trans      &kp EXCL            &kp AT                &kp HASH              &trans     &trans      &trans               &trans               &trans              &trans             &trans
+  &tog 1   &kp TILDE   &kp AMPS            &kp STAR              &kp LPAR              &kp RPAR   &kp MINUS   &kp EQUAL            &kp LPAR             &kp RPAR            &kp BSLH           &tog 1
+  &trans   &trans      &lhmini LALT DLLR   &lhmini LCTRL PRCNT   &lhmini LSHFT CARET   &trans     &kp UNDER   &rhmini LSHFT PLUS   &rhmini LCTRL LBKT   &rhmini LALT RBKT   &rhmini LWIN DQT   &trans
+  &trans   &trans      &kp EXCL            &kp AT                &kp HASH              &trans     &trans      &trans               &kp LBRC             &kp RBRC            &kp SQT            &trans
                                            &trans                &trans                &trans     &trans      &trans               &trans
             >;
         };
