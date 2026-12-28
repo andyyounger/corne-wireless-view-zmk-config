@@ -268,13 +268,13 @@
 //    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
 //    │       │     │ &lhmini lalt $ │ &lhmini lctl % │ &lhmini lsft ^ │     │  _  │ &rhmini lsft + │ &rhmini lctl { │ &rhmini lalt } │ &rhmini lgui " │       │
 //    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │       !        │       @        │       #        │     │     │                │       <        │       >        │       \        │       │
+//    │       │     │       !        │       @        │       #        │     │  \  │       |        │       <        │       >        │       ?        │       │
 //    └───────┴─────┴────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┴────────────────┴───────┘
 //                                   │                │                │     │     │                │                │
 //                                   └────────────────┴────────────────┴─────┴─────┴────────────────┴────────────────┘
   &tog 1   &kp TILDE   &kp AMPS            &kp STAR              &kp LPAR              &kp RPAR   &kp MINUS   &kp EQUAL            &kp LBKT             &kp RBKT            &kp SQT            &tog 1
   &trans   &trans      &lhmini LALT DLLR   &lhmini LCTRL PRCNT   &lhmini LSHFT CARET   &trans     &kp UNDER   &rhmini LSHFT PLUS   &rhmini LCTRL LBRC   &rhmini LALT RBRC   &rhmini LWIN DQT   &trans
-  &trans   &trans      &kp EXCL            &kp AT                &kp HASH              &trans     &trans      &trans               &kp LT               &kp GT              &kp BSLH           &trans
+  &trans   &trans      &kp EXCL            &kp AT                &kp HASH              &trans     &kp BSLH    &kp PIPE             &kp LT               &kp GT              &kp QMARK          &trans
                                            &trans                &trans                &trans     &trans      &trans               &trans
             >;
         };
