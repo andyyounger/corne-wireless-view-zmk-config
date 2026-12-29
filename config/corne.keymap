@@ -263,18 +263,18 @@
             display-name = "Sym";
             bindings = <
 //    ┌───────┬─────┬─────┬─────┬─────┬─────┬─────┬────────────────┬────────────────┬────────────────┬────────────────┬───────┐
-//    │ tog 1 │     │     │     │     │     │  (  │       )        │       -        │       =        │       \        │ tog 1 │
+//    │ tog 1 │     │     │     │     │     │  -  │       =        │       (        │       )        │       \        │ tog 1 │
 //    ├───────┼─────┼─────┼─────┼─────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │     │     │     │     │  [  │ &rhmini lsft ] │ &rhmini lctl _ │ &rhmini lalt + │ &rhmini lgui ' │       │
+//    │       │     │     │     │     │     │  _  │ &rhmini lsft + │ &rhmini lctl [ │ &rhmini lalt ] │ &rhmini lgui ' │       │
 //    ├───────┼─────┼─────┼─────┼─────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │     │     │     │     │  {  │       }        │       <        │       >        │       ?        │       │
+//    │       │     │     │     │     │     │  `  │       ~        │       {        │       }        │       ?        │       │
 //    └───────┴─────┴─────┼─────┼─────┼─────┼─────┼────────────────┼────────────────┼────────────────┴────────────────┴───────┘
 //                        │     │     │     │     │                │                │
 //                        └─────┴─────┴─────┴─────┴────────────────┴────────────────┘
-  &tog 1   &trans   &trans   &trans   &trans   &trans   &kp LPAR   &kp RPAR             &kp MINUS             &kp EQUAL           &kp BSLH           &tog 1
-  &trans   &trans   &trans   &trans   &trans   &trans   &kp LBKT   &rhmini LSHFT RBKT   &rhmini LCTRL UNDER   &rhmini LALT PLUS   &rhmini LWIN SQT   &trans
-  &trans   &trans   &trans   &trans   &trans   &trans   &kp LBRC   &kp RBRC             &kp LT                &kp GT              &kp QMARK          &trans
-                             &trans   &trans   &trans   &trans     &trans               &trans
+  &tog 1   &trans   &trans   &trans   &trans   &trans   &kp MINUS   &kp EQUAL            &kp LPAR             &kp RPAR            &kp BSLH           &tog 1
+  &trans   &trans   &trans   &trans   &trans   &trans   &kp UNDER   &rhmini LSHFT PLUS   &rhmini LCTRL LBKT   &rhmini LALT RBKT   &rhmini LWIN SQT   &trans
+  &trans   &trans   &trans   &trans   &trans   &trans   &kp GRAVE   &kp TILDE            &kp LBRC             &kp RBRC            &kp QMARK          &trans
+                             &trans   &trans   &trans   &trans      &trans               &trans
             >;
         };
 		 
