@@ -249,77 +249,95 @@
 //    ├─────────────┼────────────────┼────────────────┼────────────────┼────────────────┼──────────┼──────────┼──────────────────┼────────────────┼────────────────┼────────────────┼─────────────┤
 //    │    lsft     │       Z        │       X        │       C        │       V        │    B     │    N     │        M         │       ,        │       .        │       /        │    rsft     │
 //    └─────────────┴────────────────┴────────────────┼────────────────┼────────────────┼──────────┼──────────┼──────────────────┼────────────────┼────────────────┴────────────────┴─────────────┘
-//                                                    │                │    lt 1 tab    │ lt 3 ent │ lt 2 spc │ lt_bspdel 1 bspc │                │
+//                                                    │                │    lt 4 tab    │ lt 1 ent │ lt 2 spc │ lt_bspdel 3 bspc │                │
 //                                                    └────────────────┴────────────────┴──────────┴──────────┴──────────────────┴────────────────┘
   &trans          &kp Q            &kp W            &kp E             &kp R             &kp T       &kp Y         &kp U               &kp I             &kp O            &kp P               &kp BSPC
   &mt LCTRL ESC   &lhmini LGUI A   &lhmini LALT S   &lhmini LCTRL D   &lhmini LSHFT F   &kp G       &kp H         &rhmini RSHFT J     &rhmini LCTRL K   &rhmini LALT L   &rhmini LGUI SEMI   &mt RCTRL RET
   &kp LSHFT       &kp Z            &kp X            &kp C             &kp V             &kp B       &kp N         &kp M               &kp COMMA         &kp DOT          &kp FSLH            &kp RSHFT
-                                                    &trans            &lt 1 TAB         &lt 3 RET   &lt 2 SPACE   &lt_bspdel 1 BSPC   &trans
+                                                    &trans            &lt 4 TAB         &lt 1 RET   &lt 2 SPACE   &lt_bspdel 3 BSPC   &trans
             >;
         };
 
         // 1: symbols across both halves; reachable from either thumb.
-
         Sym {
             display-name = "Sym";
             bindings = <
-//    ┌───────┬─────┬────────────────┬────────────────┬────────────────┬─────┬─────┬────────────────┬────────────────┬────────────────┬────────────────┬───────┐
-//    │ tog 1 │  ~  │       &        │       *        │       (        │  )  │  -  │       =        │       [        │       ]        │       '        │ tog 1 │
-//    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │ &lhmini lalt $ │ &lhmini lctl % │ &lhmini lsft ^ │     │  _  │ &rhmini lsft + │ &rhmini lctl { │ &rhmini lalt } │ &rhmini lgui " │       │
-//    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │       !        │       @        │       #        │     │  \  │       |        │       <        │       >        │       ?        │       │
-//    └───────┴─────┴────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼────────────────┼────────────────┴────────────────┴───────┘
-//                                   │                │                │     │     │                │                │
-//                                   └────────────────┴────────────────┴─────┴─────┴────────────────┴────────────────┘
-  &tog 1   &kp TILDE   &kp AMPS            &kp STAR              &kp LPAR              &kp RPAR   &kp MINUS   &kp EQUAL            &kp LBKT             &kp RBKT            &kp SQT            &tog 1
-  &trans   &trans      &lhmini LALT DLLR   &lhmini LCTRL PRCNT   &lhmini LSHFT CARET   &trans     &kp UNDER   &rhmini LSHFT PLUS   &rhmini LCTRL LBRC   &rhmini LALT RBRC   &rhmini LWIN DQT   &trans
-  &trans   &trans      &kp EXCL            &kp AT                &kp HASH              &trans     &kp BSLH    &kp PIPE             &kp LT               &kp GT              &kp QMARK          &trans
-                                           &trans                &trans                &trans     &trans      &trans               &trans
+//    ┌───────┬─────┬─────┬─────┬─────┬─────┬─────┬────────────────┬────────────────┬────────────────┬────────────────┬───────┐
+//    │ tog 1 │     │     │     │     │     │  (  │       )        │       -        │       =        │       \        │ tog 1 │
+//    ├───────┼─────┼─────┼─────┼─────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
+//    │       │     │     │     │     │     │  [  │ &rhmini lsft ] │ &rhmini lctl _ │ &rhmini lalt + │ &rhmini lgui ' │       │
+//    ├───────┼─────┼─────┼─────┼─────┼─────┼─────┼────────────────┼────────────────┼────────────────┼────────────────┼───────┤
+//    │       │     │     │     │     │     │  {  │       }        │       <        │       >        │       ?        │       │
+//    └───────┴─────┴─────┼─────┼─────┼─────┼─────┼────────────────┼────────────────┼────────────────┴────────────────┴───────┘
+//                        │     │     │     │     │                │                │
+//                        └─────┴─────┴─────┴─────┴────────────────┴────────────────┘
+  &tog 1   &trans   &trans   &trans   &trans   &trans   &kp LPAR   &kp RPAR             &kp MINUS             &kp EQUAL           &kp BSLH           &tog 1
+  &trans   &trans   &trans   &trans   &trans   &trans   &kp LBKT   &rhmini LSHFT RBKT   &rhmini LCTRL UNDER   &rhmini LALT PLUS   &rhmini LWIN SQT   &trans
+  &trans   &trans   &trans   &trans   &trans   &trans   &kp LBRC   &kp RBRC             &kp LT                &kp GT              &kp QMARK          &trans
+                             &trans   &trans   &trans   &trans     &trans               &trans
             >;
         };
 		 
-        // 2: numpad (left) + arrows/mouse (right).
-
-        cursornum {
-            display-name = "curnum";
+        // 2: arrows/mouse (right).
+        Cursor {
+            display-name = "Cursor";
             bindings = <
-//    ┌───────┬─────┬────────────────┬────────────────┬────────────────┬──────┬────────────────┬────────────────┬──────────────┬────────────────┬────────────────┬───────┐
-//    │ tog 2 │  `  │       7        │       8        │       9        │  0   │ &mmv MOVE_left │ &mmv MOVE_down │ &mmv MOVE_up │ &mmv MOVE_rght │  &msc SCRL_up  │ tog 2 │
-//    ├───────┼─────┼────────────────┼────────────────┼────────────────┼──────┼────────────────┼────────────────┼──────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │ &lhmini lalt 4 │ &lhmini lctl 5 │ &lhmini lsft 6 │  -   │      left      │      down      │      up      │      rght      │                │       │
-//    ├───────┼─────┼────────────────┼────────────────┼────────────────┼──────┼────────────────┼────────────────┼──────────────┼────────────────┼────────────────┼───────┤
-//    │       │     │       1        │       2        │       3        │  =   │      home      │      pgdn      │     pgup     │      end       │ &msc SCRL_down │       │
-//    └───────┴─────┴────────────────┼────────────────┼────────────────┼──────┼────────────────┼────────────────┼──────────────┼────────────────┴────────────────┴───────┘
-//                                   │                │      lclk      │ rclk │      lclk      │      rclk      │              │
-//                                   └────────────────┴────────────────┴──────┴────────────────┴────────────────┴──────────────┘
-  &tog 2   &kp GRAVE   &kp N7            &kp N8             &kp N9             &kp N0      &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_UP   &mmv MOVE_RIGHT   &msc SCRL_UP     &tog 2
-  &trans   &trans      &lhmini LALT N4   &lhmini LCTRL N5   &lhmini LSHFT N6   &kp MINUS   &kp LEFT         &kp DOWN         &kp UP         &kp RIGHT         &trans           &trans
-  &trans   &trans      &kp N1            &kp N2             &kp N3             &kp EQUAL   &kp HOME         &kp PG_DN        &kp PG_UP      &kp END           &msc SCRL_DOWN   &trans
-                                         &trans             &mkp MB1           &mkp MB2    &mkp MB1         &mkp MB2         &trans
+//    ┌───────┬─────┬─────┬─────┬──────┬──────┬────────────────┬────────────────┬──────────────┬────────────────┬────────────────┬───────┐
+//    │ tog 2 │     │     │     │      │      │ &mmv MOVE_left │ &mmv MOVE_down │ &mmv MOVE_up │ &mmv MOVE_rght │  &msc SCRL_up  │ tog 2 │
+//    ├───────┼─────┼─────┼─────┼──────┼──────┼────────────────┼────────────────┼──────────────┼────────────────┼────────────────┼───────┤
+//    │       │     │     │     │      │      │      left      │      down      │      up      │      rght      │                │       │
+//    ├───────┼─────┼─────┼─────┼──────┼──────┼────────────────┼────────────────┼──────────────┼────────────────┼────────────────┼───────┤
+//    │       │     │     │     │      │      │      home      │      pgdn      │     pgup     │      end       │ &msc SCRL_down │       │
+//    └───────┴─────┴─────┼─────┼──────┼──────┼────────────────┼────────────────┼──────────────┼────────────────┴────────────────┴───────┘
+//                        │     │ lclk │ rclk │      lclk      │      rclk      │              │
+//                        └─────┴──────┴──────┴────────────────┴────────────────┴──────────────┘
+  &tog 2   &trans   &trans   &trans   &trans     &trans     &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_UP   &mmv MOVE_RIGHT   &msc SCRL_UP     &tog 2
+  &trans   &trans   &trans   &trans   &trans     &trans     &kp LEFT         &kp DOWN         &kp UP         &kp RIGHT         &trans           &trans
+  &trans   &trans   &trans   &trans   &trans     &trans     &kp HOME         &kp PG_DN        &kp PG_UP      &kp END           &msc SCRL_DOWN   &trans
+                             &trans   &mkp MB1   &mkp MB2   &mkp MB1         &mkp MB2         &trans
             >;
         };
 
-        // 3: F-keys, mirrored on both halves.
+        // 3: numpad (left) 
+        Num{
+            display-name = "Num";
+            bindings = <
+//    ┌───────┬─────┬────────────────┬────────────────┬────────────────┬─────┬─────┬─────┬─────┬─────┬─────┬───────┐
+//    │ tog 3 │  `  │       7        │       8        │       9        │  0  │     │     │     │     │     │ tog 3 │
+//    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼─────┼─────┼─────┼─────┼───────┤
+//    │       │     │ &lhmini lalt 4 │ &lhmini lctl 5 │ &lhmini lsft 6 │  -  │     │     │     │     │     │       │
+//    ├───────┼─────┼────────────────┼────────────────┼────────────────┼─────┼─────┼─────┼─────┼─────┼─────┼───────┤
+//    │       │     │       1        │       2        │       3        │  =  │     │     │     │     │     │       │
+//    └───────┴─────┴────────────────┼────────────────┼────────────────┼─────┼─────┼─────┼─────┼─────┴─────┴───────┘
+//                                   │                │                │     │     │     │     │
+//                                   └────────────────┴────────────────┴─────┴─────┴─────┴─────┘
+  &tog 3   &kp GRAVE   &kp N7            &kp N8             &kp N9             &kp N0      &trans   &trans   &trans   &trans   &trans   &tog 3
+  &trans   &trans      &lhmini LALT N4   &lhmini LCTRL N5   &lhmini LSHFT N6   &kp MINUS   &trans   &trans   &trans   &trans   &trans   &trans
+  &trans   &trans      &kp N1            &kp N2             &kp N3             &kp EQUAL   &trans   &trans   &trans   &trans   &trans   &trans
+                                         &trans             &trans             &trans      &trans   &trans   &trans
+            >;
+        };
+
+        // 4: F-keys
         // SYSREQ/SLCK/PSCRN kept on the right outer column (no lily
         // equivalent there; drop them if you want byte-for-byte parity).
 
         funcr {
             display-name = "funcright";
             bindings = <
-//    ┌───────┬─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────┬─────┬─────────────────┬─────────────────┬─────────────────┬───────────────────┬───────┐
-//    │ tog 3 │       f9        │       f10       │       f11       │       f12       │     │ f9  │       f10       │       f11       │       f12       │      sys_req      │ tog 3 │
-//    ├───────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────┼─────┼─────────────────┼─────────────────┼─────────────────┼───────────────────┼───────┤
-//    │       │ &lhmini lgui f5 │ &lhmini lalt f6 │ &lhmini lctl f7 │ &lhmini lsft f8 │     │ f5  │ &rhmini lsft f6 │ &rhmini lctl f7 │ &rhmini lalt f8 │ &rhmini lgui slck │       │
-//    ├───────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────┼─────┼─────────────────┼─────────────────┼─────────────────┼───────────────────┼───────┤
-//    │       │       f1        │       f2        │       f3        │       f4        │     │ f1  │       f2        │       f3        │       f4        │       pscr        │       │
-//    └───────┴─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────┼─────┼─────────────────┼─────────────────┼─────────────────┴───────────────────┴───────┘
-//                                                │                 │                 │     │     │                 │                 │
-//                                                └─────────────────┴─────────────────┴─────┴─────┴─────────────────┴─────────────────┘
-  &tog 3   &kp F9            &kp F10           &kp F11            &kp F12            &trans   &kp F9   &kp F10            &kp F11            &kp F12           &kp SYSREQ          &tog 3
-  &trans   &lhmini LWIN F5   &lhmini LALT F6   &lhmini LCTRL F7   &lhmini LSHFT F8   &trans   &kp F5   &rhmini LSHFT F6   &rhmini LCTRL F7   &rhmini LALT F8   &rhmini LWIN SLCK   &trans
-  &trans   &kp F1            &kp F2            &kp F3             &kp F4             &trans   &kp F1   &kp F2             &kp F3             &kp F4            &kp PSCRN           &trans
-                                               &trans             &trans             &trans   &trans   &trans             &trans
+//    ┌───────┬─────┬─────┬─────┬─────┬─────┬─────┬─────────────────┬─────────────────┬─────────────────┬───────────────────┬───────┐
+//    │ tog 4 │     │     │     │     │     │ f9  │       f10       │       f11       │       f12       │      sys_req      │ tog 4 │
+//    ├───────┼─────┼─────┼─────┼─────┼─────┼─────┼─────────────────┼─────────────────┼─────────────────┼───────────────────┼───────┤
+//    │       │     │     │     │     │     │ f5  │ &rhmini lsft f6 │ &rhmini lctl f7 │ &rhmini lalt f8 │ &rhmini lgui slck │       │
+//    ├───────┼─────┼─────┼─────┼─────┼─────┼─────┼─────────────────┼─────────────────┼─────────────────┼───────────────────┼───────┤
+//    │       │     │     │     │     │     │ f1  │       f2        │       f3        │       f4        │       pscr        │       │
+//    └───────┴─────┴─────┼─────┼─────┼─────┼─────┼─────────────────┼─────────────────┼─────────────────┴───────────────────┴───────┘
+//                        │     │     │     │     │                 │                 │
+//                        └─────┴─────┴─────┴─────┴─────────────────┴─────────────────┘
+  &tog 4   &trans   &trans   &trans   &trans   &trans   &kp F9   &kp F10            &kp F11            &kp F12           &kp SYSREQ          &tog 4
+  &trans   &trans   &trans   &trans   &trans   &trans   &kp F5   &rhmini LSHFT F6   &rhmini LCTRL F7   &rhmini LALT F8   &rhmini LWIN SLCK   &trans
+  &trans   &trans   &trans   &trans   &trans   &trans   &kp F1   &kp F2             &kp F3             &kp F4            &kp PSCRN           &trans
+                             &trans   &trans   &trans   &trans   &trans             &trans
             >;
         };
     };
