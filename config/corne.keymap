@@ -247,13 +247,13 @@
 //    ├─────────────┼────────────────┼────────────────┼────────────────┼────────────────┼──────────┼──────────┼──────────────────┼────────────────┼────────────────┼────────────────┼─────────────┤
 //    │ mt lctl esc │ &lhmini lgui A │ &lhmini lalt S │ &lhmini lctl D │ &lhmini lsft F │    G     │    H     │  &rhmini rsft J  │ &rhmini lctl K │ &rhmini lalt L │ &rhmini lgui ; │ mt rctl ent │
 //    ├─────────────┼────────────────┼────────────────┼────────────────┼────────────────┼──────────┼──────────┼──────────────────┼────────────────┼────────────────┼────────────────┼─────────────┤
-//    │    lsft     │       Z        │       X        │       C        │       V        │    B     │    N     │        M         │       ,        │       .        │       /        │    rsft     │
+//    │    lsft     │       Z        │       X        │       C        │       V        │  lt 5 B  │  lt 5 N  │        M         │       ,        │       .        │       /        │    rsft     │
 //    └─────────────┴────────────────┴────────────────┼────────────────┼────────────────┼──────────┼──────────┼──────────────────┼────────────────┼────────────────┴────────────────┴─────────────┘
 //                                                    │                │    lt 4 tab    │ lt 1 ent │ lt 2 spc │ lt_bspdel 3 bspc │                │
 //                                                    └────────────────┴────────────────┴──────────┴──────────┴──────────────────┴────────────────┘
   &trans          &kp Q            &kp W            &kp E             &kp R             &kp T       &kp Y         &kp U               &kp I             &kp O            &kp P               &kp BSPC
   &mt LCTRL ESC   &lhmini LGUI A   &lhmini LALT S   &lhmini LCTRL D   &lhmini LSHFT F   &kp G       &kp H         &rhmini RSHFT J     &rhmini LCTRL K   &rhmini LALT L   &rhmini LGUI SEMI   &mt RCTRL RET
-  &kp LSHFT       &kp Z            &kp X            &kp C             &kp V             &kp B       &kp N         &kp M               &kp COMMA         &kp DOT          &kp FSLH            &kp RSHFT
+  &kp LSHFT       &kp Z            &kp X            &kp C             &kp V             &lt 5 B     &lt 5 N       &kp M               &kp COMMA         &kp DOT          &kp FSLH            &kp RSHFT
                                                     &trans            &lt 4 TAB         &lt 1 RET   &lt 2 SPACE   &lt_bspdel 3 BSPC   &trans
             >;
         };
@@ -340,5 +340,27 @@
                              &trans   &trans   &trans   &trans   &trans             &trans
             >;
         };
+	
+        // 5: number row 
+		// 
+        Num{
+            display-name = "Num";
+            bindings = <
+//    ┌───────┬────────────────┬────────────────┬────────────────┬────────────────┬─────┬─────┬────────────────┬──────────────────┬────────────────┬────────────────┬───────┐
+//    │ tog 5 │       1        │       2        │       3        │       4        │  5  │  6  │       7        │        8         │       9        │       0        │ tog 5 │
+//    ├───────┼────────────────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼──────────────────┼────────────────┼────────────────┼───────┤
+//    │       │ &lhmini lgui ! │ &lhmini lalt @ │ &lhmini lctl # │ &lhmini lsft $ │  %  │  ^  │ &rhmini lsft & │ &rhmini lctlTL * │ &rhmini lalt ( │ &rhmini lgui ) │       │
+//    ├───────┼────────────────┼────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼──────────────────┼────────────────┼────────────────┼───────┤
+//    │       │                │                │                │                │     │     │                │                  │                │                │       │
+//    └───────┴────────────────┴────────────────┼────────────────┼────────────────┼─────┼─────┼────────────────┼──────────────────┼────────────────┴────────────────┴───────┘
+//                                              │                │                │     │     │                │                  │
+//                                              └────────────────┴────────────────┴─────┴─────┴────────────────┴──────────────────┘
+  &tog 5   &kp N1              &kp N2            &kp N3               &kp N4                 &kp N5      &kp N6      &kp N7               &kp N8              &kp N9              &kp N0              &tog 5
+  &trans   &lhmini LGUI EXCL   &lhmini LALT AT   &lhmini LCTRL HASH   &lhmini LSHFT DOLLAR   &kp PRCNT   &kp CARET   &rhmini LSHFT AMPS   &rhmini LCTL STAR   &rhmini LALT LPAR   &rhmini LGUI RPAR   &trans
+  &trans   &trans              &trans            &trans               &trans                 &trans      &trans      &trans               &trans              &trans              &trans              &trans
+                                                 &trans               &trans                 &trans      &trans      &trans               &trans
+            >;
+        };
     };
+
 };
